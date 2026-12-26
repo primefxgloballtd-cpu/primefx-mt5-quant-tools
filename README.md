@@ -68,6 +68,10 @@ console.log({
 | `evaluateRobotSafetyReadiness` | 6-gate pre-capital safe testing readiness evaluator | [Forex Trading Robot: How to Test Safely](https://primefxrobot.com/guides/forex-trading-robot/) |
 | `evaluateRobotShortlist` | 5-pillar EA shortlist screener & 12-month cost drag calculator | [Best Forex Robots Evaluation Guide](https://primefxrobot.com/guides/best-forex-robots/) |
 
+## Free MetaTrader 5 Indicator (`mql5/PrimeFX_XAUUSD_Risk_HUD.mq5`)
+
+This repository also ships a zero-DLL, zero-`WebRequest`, strictly read-only MetaTrader 5 chart HUD (`mql5/PrimeFX_XAUUSD_Risk_HUD.mq5`) that reads live broker Contract Size (`100 oz` vs. `10 oz` vs. `1 oz`), Spread, `SYMBOL_TRADE_STOPS_LEVEL`, Hedging vs. Netting mode, and flags **Minimum-Lot Traps** before you attach any Expert Advisor. Full methodology: [Gold EA Risk Management Guide](https://primefxrobot.com/guides/gold-ea-risk-management/).
+
 ## AI Agent Skill (`skills.sh`)
 
 This repository includes an installable agent skill at `skills/mt5-ea-risk-audit/SKILL.md`:
