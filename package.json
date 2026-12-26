@@ -1,0 +1,41 @@
+{
+  "name": "primefx-mt5-quant-tools",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript quantitative risk, Monte Carlo, CUSUM alpha-decay, XAUUSD sizing, and MetaTrader 5 Expert Advisor audit calculators.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./phase1": "./src/authority-tools.js",
+    "./phase2": "./src/phase2-tools.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "metatrader5",
+    "mt5",
+    "forex-ea",
+    "xauusd",
+    "gold-trading",
+    "monte-carlo",
+    "cusum",
+    "position-sizing",
+    "prop-firm",
+    "algorithmic-trading",
+    "risk-management"
+  ],
+  "author": "PRIMEFX GLOBAL LTD <https://primefxrobot.com/about/>",
+  "license": "MIT",
+  "homepage": "https://primefxrobot.com/guides/",
+  "bugs": {
+    "url": "https://github.com/primefxgloballtd-cpu/primefx-mt5-quant-tools/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/primefxgloballtd-cpu/primefx-mt5-quant-tools.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
